@@ -3,195 +3,88 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- ضعي سطر التحقق من Google Search Console في السطر التالي مباشرة -->
-  
   <title>الأماني كيو للعقارات | AL AMANI Q REAL ESTATE</title>
-  <meta name="description" content="الأماني كيو للعقارات - بيع، شراء، تأجير، وإدارة العقارات في دولة الإمارات العربية المتحدة. للتواصل: 052 1666 395" />
+  <meta name="description" content="الأماني كيو للعقارات (AL AMANI Q REAL ESTATE) - خدمات عقارية متكاملة." />
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background-color: #f8f6f2;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: #f6f4f0;
       color: #1f2421;
       line-height: 1.7;
-    }
-    header {
-      background: linear-gradient(135deg, #1b2a26 0%, #2c423b 100%);
-      color: #ffffff;
-      text-align: center;
-      padding: 60px 20px;
-      border-bottom: 4px solid #c5a059;
-    }
-    header h1 {
-      font-size: 2.2rem;
-      margin-bottom: 8px;
-      color: #f3e5c8;
-    }
-    header h2 {
-      font-size: 1.1rem;
-      font-weight: 400;
-      letter-spacing: 2px;
-      color: #d6c39c;
-      margin-bottom: 25px;
-    }
-    .cta-group {
+      min-height: 100vh;
       display: flex;
+      align-items: center;
       justify-content: center;
-      gap: 15px;
-      flex-wrap: wrap;
-    }
-    .btn {
-      display: inline-block;
-      padding: 12px 26px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 1rem;
-      transition: 0.3s;
-    }
-    .btn-gold {
-      background-color: #c5a059;
-      color: #1b2a26;
-    }
-    .btn-gold:hover {
-      background-color: #d8b46c;
-    }
-    .btn-whatsapp {
-      background-color: #25d366;
-      color: #ffffff;
-    }
-    .btn-whatsapp:hover {
-      background-color: #1ebe5d;
-    }
-    .container {
-      max-width: 1000px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-    .section-title {
-      text-align: center;
-      font-size: 1.6rem;
-      color: #1b2a26;
-      margin-bottom: 25px;
-      position: relative;
-    }
-    .about-box {
-      background: #ffffff;
-      padding: 30px;
-      border-radius: 12px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-      text-align: center;
-      margin-bottom: 40px;
-      border-top: 3px solid #c5a059;
-    }
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-      margin-bottom: 40px;
+      padding: 24px;
     }
     .card {
+      width: 100%;
+      max-width: 680px;
       background: #ffffff;
-      padding: 25px;
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-      text-align: center;
-      border-bottom: 3px solid #c5a059;
-    }
-    .card h3 {
-      color: #1b2a26;
-      margin-bottom: 10px;
-      font-size: 1.2rem;
-    }
-    .card p {
-      color: #555;
-      font-size: 0.95rem;
-    }
-    .contact-box {
-      background: #1b2a26;
-      color: #ffffff;
-      padding: 35px 20px;
-      border-radius: 12px;
+      border: 1px solid #e5dfd5;
+      border-radius: 18px;
+      padding: 36px 28px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
       text-align: center;
     }
-    .contact-box h3 {
-      color: #f3e5c8;
-      margin-bottom: 12px;
-      font-size: 1.4rem;
-    }
-    .phone-number {
-      font-size: 1.5rem;
-      font-weight: bold;
-      color: #c5a059;
-      direction: ltr;
+    .badge {
       display: inline-block;
-      margin: 10px 0 20px;
+      background-color: #efe9de;
+      color: #6b532c;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
     }
-    footer {
-      text-align: center;
-      padding: 25px 15px;
-      color: #666;
-      font-size: 0.9rem;
+    h1 { font-size: 28px; font-weight: 800; color: #181c1a; margin-bottom: 6px; }
+    .en-name {
+      font-size: 15px; font-weight: 700; letter-spacing: 1.2px;
+      color: #6b532c; margin-bottom: 20px; direction: ltr;
     }
+    p.desc { font-size: 16px; color: #4a524d; margin-bottom: 28px; }
+    .contact-box {
+      background-color: #faf8f5;
+      border: 1px solid #ebe5da;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+    .contact-label { font-size: 14px; color: #636b66; margin-bottom: 8px; }
+    .phone {
+      display: inline-block; font-size: 22px; font-weight: 800;
+      color: #181c1a; direction: ltr; unicode-bidi: isolate; text-decoration: none;
+    }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 12px 22px; border-radius: 10px;
+      text-decoration: none; font-weight: 700; font-size: 15px;
+      background-color: #1f2421; color: #ffffff;
+    }
+    .btn.secondary { background-color: #efe9de; color: #1f2421; }
+    footer { margin-top: 24px; font-size: 13px; color: #7a827d; }
   </style>
 </head>
 <body>
-
-  <header>
+  <main class="card">
+    <div class="badge">الموقع الرسمي</div>
     <h1>الأماني كيو للعقارات</h1>
-    <h2>AL AMANI Q REAL ESTATE</h2>
-    <div class="cta-group">
-      <a href="tel:0521666395" class="btn btn-gold">اتصل بنا: <span dir="ltr" style="unicode-bidi: embed;">052 1666 395</span></a>
-      <a href="https://wa.me/971521666395" class="btn btn-whatsapp" target="_blank">تواصل عبر واتساب</a>
-    </div>
-  </header>
-
-  <div class="container">
-    <div class="about-box">
-      <h2 class="section-title">من نحن</h2>
-      <p>
-        تقدم شركة <strong>الأماني كيو للعقارات (AL AMANI Q REAL ESTATE)</strong> حلولاً عقارية متكاملة تلبي تطلعات المستثمرين والباحثين عن السكن الراقي، مع التزام تام بالمصداقية والاحترافية في جميع المعاملات العقارية.
-      </p>
-    </div>
-
-    <h2 class="section-title">خدماتنا العقارية</h2>
-    <div class="services-grid">
-      <div class="card">
-        <h3>البيع والشراء</h3>
-        <p>توفير أفضل الفرص العقارية السكنية والتجارية بأسعار تنافسية ومواقع مميزة.</p>
-      </div>
-      <div class="card">
-        <h3>التأجير العقاري</h3>
-        <p>إيجاد العقار المناسب للإيجار السكني أو التجاري بسرعة وسهولة تامة.</p>
-      </div>
-      <div class="card">
-        <h3>إدارة العقارات</h3>
-        <p>إدارة شاملة للممتلكات ومتابعة عقود الإيجار والصيانة لحفظ قيمة استثمارك.</p>
-      </div>
-      <div class="card">
-        <h3>الاستشارات العقارية</h3>
-        <p>تقديم دراسات واستشارات دقيقة لمساعدتك في اتخاذ القرار الاستثماري الأمثل.</p>
-      </div>
-    </div>
-
+    <div class="en-name">AL AMANI Q REAL ESTATE</div>
+    <p class="desc">
+      نرحب بكم في الموقع الرسمي لشركة الأماني كيو للعقارات. نسعد بتواصلكم واستفساراتكم العقارية.
+    </p>
     <div class="contact-box">
-      <h3>تواصل مع الأماني كيو للعقارات</h3>
-      <p>فريقنا جاهز للرد على استفساراتكم العقارية على مدار الساعة</p>
-      <div class="phone-number" dir="ltr" style="unicode-bidi: embed;">052 1666 395</div>
-      <div class="cta-group">
-        <a href="tel:0521666395" class="btn btn-gold">اتصال مباشر</a>
-        <a href="https://wa.me/971521666395" class="btn btn-whatsapp" target="_blank">محادثة واتساب</a>
-      </div>
+      <div class="contact-label">رقم التواصل المباشر</div>
+      <a class="phone" href="tel:0521666395" dir="ltr">052 1666395</a>
     </div>
-  </div>
-
-  <footer>
-    &copy; 2026 الأماني كيو للعقارات - AL AMANI Q REAL ESTATE. جميع الحقوق محفوظة.
-  </footer>
-
+    <div class="actions">
+      <a class="btn" href="tel:0521666395" dir="ltr">اتصال مباشر</a>
+      <a class="btn secondary" href="https://wa.me/971521666395" target="_blank" rel="noopener noreferrer">تواصل واتساب</a>
+    </div>
+    <footer>
+      © جميع الحقوق محفوظة — الأماني كيو للعقارات (AL AMANI Q REAL ESTATE)
+    </footer>
+  </main>
 </body>
 </html>
